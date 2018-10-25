@@ -14,7 +14,7 @@ You need an API key to perform basic [HTTP Authorization](https://developer.mozi
 
 1. Set request headers:
 
-    `Authorization: Basic YWxhZGRpbjpvcGVuc2VzYW1l`
+    `Authorization: Basic dmVla2xzOnlvdXIgYXBpIGtleQ==`
 
 1. Send request:
 
