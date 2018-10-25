@@ -6,7 +6,7 @@ If you're unfamiliar on how to use a REST API, we recommend you to visit [REST A
 
 The API endpoint is https://public.api.veekls.com and it receives and responds JSON data only, so make sure all your requests are `application/json` and always using the `UTF-8` charset.
 
-### API Key
+## API Key
 
 You need an API key to perform basic [HTTP Authorization](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization).
 
