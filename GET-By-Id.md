@@ -18,11 +18,7 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
   - 24 char HEX string.
 
 #### Query String Parameters:
-- `skip`: Optional -The number of records to skip for pagination.
-  - Numeric value from `0` to `n`.
-
-- `limit`: Optional - The maximum number of records to return.
-  - Numeric value from `1` to `50`.
+- None.
 
 ### Response
 #### Headers:
