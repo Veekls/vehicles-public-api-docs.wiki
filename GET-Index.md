@@ -57,7 +57,7 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
     "version": String, // Optional.
     "characteristics": [String], // Const string value array (might be empty).
     "pictures": [String], // String 24 char HEX value array (might be empty).
-    "reservedAt": String, // Date ISO string value.
+    "reservedAt": String, // Date ISO string value (optional).
     "promo": {
       "message": String // Optional.
     }
