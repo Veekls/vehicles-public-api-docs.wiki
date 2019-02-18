@@ -1,6 +1,6 @@
 ## HTTP Endopint
 
-This method lists all available, non sold, reserved or archived vehicles that match the Organization's credentials.
+This method lists all available, non sold, reserved or archived Vehicles that match the Organization's credentials.
 
 Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-api-docs/wiki/Getting-Started) page to learn how to set the authorization headers.
 
