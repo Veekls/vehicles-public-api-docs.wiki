@@ -1,4 +1,6 @@
-To display a picture for a Vehicle from it's pictures array you must use our pictures CDN.
+## HTTP Endopint
+
+Veekls pictures CDN.
 
 #### Methods:
 - `GET`
