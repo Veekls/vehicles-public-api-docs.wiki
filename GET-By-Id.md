@@ -38,40 +38,31 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
 - `500`: The request was unsuccessful because an unknown error occurred.
 
 #### Body:
-- `JSON`: A JSON array with the following structure:
+- `JSON`: A JSON object with the following structure:
 
 ```js
-[
-  {
-    // 1
-    "_id": String, // String 24 char HEX value.
-    "odometer": Number, // Numeric value from `0` to `n`.
-    "price": Number, // Numeric value from `0` to `n`.
-    "gearbox": String, // Const String value.
-    "brand": String,
-    "model": String,
-    "color": String,
-    "fuel": String, // Const string value.
-    "type": String, // Const string value.
-    "year": Number, // Numeric value from `1809` to `n`.
-    "plate": String,
-    "version": String, // Optional.
-    "characteristics": [String], // Const string value array (might be empty).
-    "pictures": [String], // String 24 char HEX value array (might be empty).
-    "reservedAt": String, // Date ISO string value (optional).
-    "promo": {
-      "message": String // Optional.
-    }
-  },
-  {
-    // 2
-    // ...
-  },
-  {
-    // n
-    // ...
+{
+  "_id": String, // String 24 char HEX value.
+  "odometer": Number, // Numeric value from `0` to `n`.
+  "price": Number, // Numeric value from `0` to `n`.
+  "gearbox": String, // Const String value.
+  "brand": String,
+  "model": String,
+  "color": String,
+  "fuel": String, // Const string value.
+  "type": String, // Const string value.
+  "year": Number, // Numeric value from `1809` to `n`.
+  "plate": String,
+  "version": String, // Optional.
+  "characteristics": [String], // Const string value array (might be empty).
+  "pictures": [String], // String 24 char HEX value array (might be empty).
+  "archivedAt": String, // Date ISO string value (optional).
+  "reservedAt": String, // Date ISO string value (optional).
+  "soldAt": String, // Date ISO string value (optional).
+  "promo": {
+    "message": String // Optional.
   }
-]
+}
 ```
 
 ##### Properties:
@@ -89,5 +80,7 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
 - `version`: The Vehicle's version name.
 - `characteristics`: The Vehicle's characteristics constant array (see [Constants](https://github.com/Veekls/vehicles-public-api-docs/wiki/Constants#characteristics) for details).
 - `pictures` The Vehicle's pictures array (see [Loading Pictures](https://github.com/Veekls/vehicles-public-api-docs/wiki/Pictures-CDN) for details).
+- `archivedAt`: An ISO Date string indicating whether the Vehicle is archived and when.
 - `reservedAt`: An ISO Date string indicating whether the Vehicle is reserved and when.
+- `soldAt`: An ISO Date string indicating whether the Vehicle is sold and when.
 - `promo.message`: The Vehicle's promotional message.
