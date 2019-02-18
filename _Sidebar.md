@@ -1,4 +1,4 @@
-* [Home](https://github.com/Veekls/public-api-docs/wiki)
+* [Home](/)
 * [Getting Started](https://github.com/Veekls/public-api-docs/wiki/Getting-Started)
 * [API Methods](https://github.com/Veekls/public-api-docs/wiki/Methods)
   * [GET Index](https://github.com/Veekls/public-api-docs/wiki/Methods)
