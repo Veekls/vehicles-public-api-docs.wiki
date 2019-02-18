@@ -17,9 +17,6 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
 - `_id`: The Vehicle's unique identifier.
   - 24 char HEX string.
 
-#### Query String Parameters:
-- None.
-
 ### Response
 #### Headers:
 - `Total-Count`: The total records found.
