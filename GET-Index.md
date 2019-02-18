@@ -72,3 +72,21 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
   }
 ]
 ```
+
+##### Properties:
+- `_id`: The Vehicle's unique identifier.
+- `odometer`: The Vehicle's mileage in kilometers.
+- `price`: The Vehicle's local price.
+- `gearbox`: The Vehicle's gearbox type (see [Constants](https://github.com/Veekls/vehicles-public-api-docs/wiki/Constants#gearboxes) for details).
+- `brand`: The Vehicle's brand name.
+- `model`: The Vehicle's model name.
+- `color`: The Vehicle's color name.
+- `fuel`: The Vehicle's fuel type (see [Constants](https://github.com/Veekls/vehicles-public-api-docs/wiki/Constants#fuels) for details).
+- `type`: The Vehicle's type (see [Constants](https://github.com/Veekls/vehicles-public-api-docs/wiki/Constants#types) for details).
+- `year`: The Vehicle's year.
+- `plate`: The Vehicle's local plate number or identifier.
+- `version`: The Vehicle's version name.
+- `characteristics`: The Vehicle's characteristics constant array (see [Constants](https://github.com/Veekls/vehicles-public-api-docs/wiki/Constants#characteristics) for details).
+- `pictures` The Vehicle's pictures array (see [Loading Pictures](https://github.com/Veekls/vehicles-public-api-docs/wiki/Loading-Pictures) for details).
+- `reservedAt`: An ISO Date string indicating whether the Vehicle is reserved and when.
+- `promo.message`: The Vehicle's promotional message.
