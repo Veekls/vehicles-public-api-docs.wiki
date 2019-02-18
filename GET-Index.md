@@ -13,9 +13,6 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
 - `Authorization`: Required - The authorization credentials.
   - Base64 string.
 
-#### Path Parameters:
-- None.
-
 #### Query String Parameters:
 - `skip`: Optional -The number of records to skip for pagination.
   - Numeric value from `0` to `n`.
