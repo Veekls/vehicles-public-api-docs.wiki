@@ -7,7 +7,7 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
 - `GET`
 
 #### URL:
-- `https://vehicles.public.api.veekls.com/by/:_id`
+- `https://vehicles.public.api.veekls.com/by/id/:_id`
 
 #### Headers:
 - `Authorization`: Required - The authorization credentials.
