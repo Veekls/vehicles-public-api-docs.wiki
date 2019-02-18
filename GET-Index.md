@@ -87,6 +87,6 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
 - `plate`: The Vehicle's local plate number or identifier.
 - `version`: The Vehicle's version name.
 - `characteristics`: The Vehicle's characteristics constant array (see [Constants](https://github.com/Veekls/vehicles-public-api-docs/wiki/Constants#characteristics) for details).
-- `pictures` The Vehicle's pictures array (see [Loading Pictures](https://github.com/Veekls/vehicles-public-api-docs/wiki/Loading-Pictures) for details).
+- `pictures` The Vehicle's pictures array (see [Loading Pictures](https://github.com/Veekls/vehicles-public-api-docs/wiki/Pictures-CDN) for details).
 - `reservedAt`: An ISO Date string indicating whether the Vehicle is reserved and when.
 - `promo.message`: The Vehicle's promotional message.
