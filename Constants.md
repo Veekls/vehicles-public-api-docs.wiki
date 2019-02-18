@@ -2,6 +2,8 @@
 
 This is a list of constant values that **Veekls** uses a to identify different aspects of a record.
 
+You may translate this values as you see fit.
+
 ### Types:
 This values identify the Vehicle type.
 
