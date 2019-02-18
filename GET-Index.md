@@ -43,20 +43,23 @@ Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-
 [
   {
     // 1
-    "_id": String, // String 24 char HEX value
-    "odometer": Number, // Numeric value from `0` to `n`
-    "price": Number, // Numeric value from `0` to `n`
-    "gearbox": String, // Const String value
+    "_id": String, // String 24 char HEX value.
+    "odometer": Number, // Numeric value from `0` to `n`.
+    "price": Number, // Numeric value from `0` to `n`.
+    "gearbox": String, // Const String value.
     "brand": String,
     "model": String,
     "color": String,
-    "fuel": String, // Const string value
-    "type": String, // Const string value
-    "year": Number, // Numeric value from 1809 to 20xx
+    "fuel": String, // Const string value.
+    "type": String, // Const string value.
+    "year": Number, // Numeric value from `1809` to `n`.
     "plate": String,
-    "version": String, // Optional
-    "characteristics": [String], // Const string value array (might be empty)
-    "pictures": [String] // String 24 char HEX value array (might be empty)
+    "version": String, // Optional.
+    "characteristics": [String], // Const string value array (might be empty).
+    "pictures": [String], // String 24 char HEX value array (might be empty).
+    "promo": {
+      "message": String // Optional.
+    }
   },
   {
     // 2
