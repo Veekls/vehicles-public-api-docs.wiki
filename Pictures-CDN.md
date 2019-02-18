@@ -1,4 +1,4 @@
-## HTTP Endopint
+## HTTP Endpoint
 
 Veekls pictures CDN.
 
