@@ -1,5 +1,7 @@
 ## HTTP Endopint
 
+This method returns a single Vehicle that matches the provided identifier and Organization's credentials.
+
 Please refer to the [Getting Started](https://github.com/Veekls/vehicles-public-api-docs/wiki/Getting-Started) page to learn how to set the authorization headers.
 
 ### Request
