@@ -1,4 +1,4 @@
-## HTTP Endopint
+## HTTP Endpoint
 
 This method returns a single Vehicle that matches the provided identifier and Organization's credentials.
 
