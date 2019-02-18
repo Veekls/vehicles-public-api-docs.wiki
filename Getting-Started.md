@@ -4,7 +4,7 @@ If you're unfamiliar on how to use a REST API, we recommend you to visit [REST A
 
 ## Setting up
 
-The API endpoint is https://public.api.veekls.com and it receives and responds JSON data only, so make sure all your requests are `application/json` and always using the `UTF-8` charset.
+The API endpoint is https://vehicles.public.api.veekls.com and it receives and responds JSON data only, so make sure all your requests are `application/json` and always using the `UTF-8` charset encoding.
 
 ## API Key
 
@@ -18,7 +18,7 @@ You need an API key to perform basic [HTTP Authorization](https://developer.mozi
 
 1. Send request:
 
-    `GET https://public.api.veekls.com/vehicles`
+    `GET https://vehicles.public.api.veekls.com/`
 
 1. Response:
 
@@ -26,12 +26,10 @@ You need an API key to perform basic [HTTP Authorization](https://developer.mozi
     [
       {
         "_id": "5b4cc7702b244d1b27000000",
-        "pictures": {
-          "public": [
-            "5b4cc7702b244d1b27000000",
-            "..."
-          ]
-        },
+        "pictures": [
+          "5b4cc7702b244d1b27000000",
+          "..."
+        ],
         "characteristics": [
           "CHARACTERISTICS.VEHICLE.COMFORT.CD_RECEIVER",
           "CHARACTERISTICS.VEHICLE.COMFORT.ADJUSTABLE_STEERING_WHEEL",
@@ -56,12 +54,10 @@ You need an API key to perform basic [HTTP Authorization](https://developer.mozi
       },
       {
         "_id": "5b4cc7702b244d1b27000001",
-        "pictures": {
-          "public": [
-            "5b4cc7702b244d1b27000001",
-            "..."
-          ]
-        },
+        "pictures": [
+          "5b4cc7702b244d1b27000001",
+          "..."
+        ],
         "characteristics": [
           "CHARACTERISTICS.VEHICLE.COMFORT.CD_RECEIVER"
         ],
