@@ -4,7 +4,7 @@ If you're unfamiliar on how to use a REST API, we recommend you to visit the [RE
 
 ## Setting up
 
-The API endpoint is https://vehicles.public.api.veekls.com and it receives and responds JSON data only, so make sure all your requests are `application/json` and always using the `UTF-8` charset encoding.
+The API endpoint is https://vehicles.public.api.veekls.com and it receives and responds JSON data only, so make sure all your requests are `application/json` and are always using the `UTF-8` charset encoding.
 
 ## API Key
 
