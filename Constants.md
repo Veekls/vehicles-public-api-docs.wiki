@@ -1,6 +1,6 @@
 ## Veekls Constant Values
 
-This is a list of constant values that **Veekls** uses a to identify different aspects of a record.
+This is a list of constant values that **Veekls** uses a to identify different aspects of a Vehicle.
 
 You may translate this values as you see fit.
 
