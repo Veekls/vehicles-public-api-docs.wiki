@@ -5,7 +5,7 @@ This is a list of constant values that **Veekls** uses a to identify different a
 You may translate this values as you see fit.
 
 ### Types:
-This values identify the Vehicle type.
+These values identify the Vehicle type.
 
 - `TYPES.VEHICLE.AUTOMOBILE`
 - `TYPES.VEHICLE.MOTORCYCLE`
@@ -17,13 +17,13 @@ This values identify the Vehicle type.
 - `TYPES.VEHICLE.SUV`
 
 ### Gearboxes:
-This values identify what type of gearbox the Vehicle has.
+These values identify what type of gearbox the Vehicle has.
 
 - `GEARBOX.MANUAL`
 - `GEARBOX.AUTO`
 
 ### Fuels:
-This values identify which type of fuel the Vehicle uses.
+These values identify which type of fuel the Vehicle uses.
 
 - `FUEL.NATURAL_GAS`
 - `FUEL.BIODIESEL`
@@ -37,7 +37,7 @@ This values identify which type of fuel the Vehicle uses.
 - `FUEL.DIESEL`
 
 ### Characteristics:
-This values identify what characteristics the Vehicle has.
+These values identify what characteristics the Vehicle has.
 
 #### Comfort:
 - `CHARACTERISTICS.VEHICLE.COMFORT.AC`
